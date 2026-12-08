@@ -1,3 +1,8 @@
+
+<p align="center">
+  <img src="asset/terminalglow-preview.png" alt="terminalGlow Preview" width="100%">
+</p>
+
 # terminalGlow
 
 A personalized terminal welcome screen, 3D-style text generator, live system dashboard and Modern Gradient shell prompt.
